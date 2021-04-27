@@ -1,7 +1,7 @@
 Welcome to the ckman wiki!
 
 TODO:
-- [x] DeleteNode应当清理ZK
+- [x] DeleteNode应当清理ZK([#44](https://github.com/housepower/ckman/pull/44))
 - [ ] 加Sponsor图标以及维护者二维码
 - [ ] 部署升级等慢操作的进度信息
 - [ ] 挂载归档数据
