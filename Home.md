@@ -13,5 +13,5 @@ TODO:
 - [ ] 增加集群配置文件修改功能
 - [ ] 增加集群元数据管理
 - [ ] 用户管理
-- [ ] macros放入config.d
+- [x] macros放入config.d(v1.3.3)
 
