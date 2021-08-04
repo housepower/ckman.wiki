@@ -15,4 +15,4 @@ TODO:
 - [ ] 用embedfs替代pkger
 - [ ] 前端用vue3重写和完全开源
 - [ ] 集群迁移-换机器，保持shard数目不表
-- [ ] 数据迁移-从一个集群到另一个集群，两集群shard数目可能不等
+- [ ] 数据迁移-从一个集群到另一个集群，两集群shard数目可能不等(考虑[#21945](https://github.com/ClickHouse/ClickHouse/pull/21945))
