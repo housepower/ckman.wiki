@@ -10,6 +10,7 @@ TODO:
 - [ ] 用户管理
 - [ ] Prometheus配置管理
 - [ ] 数据安全管理
+- [ ] tgz无root部署
 - [ ] ZooKeeper的部署和升级
 - [ ] 一键发布版本
 - [ ] 用embedfs替代pkger
